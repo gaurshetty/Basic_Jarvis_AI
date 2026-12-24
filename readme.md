@@ -31,7 +31,7 @@ Python packages used by the project:
 1. Open PowerShell and change to the project directory:
 
 ```powershell
-cd C:\Users\gajanan\Downloads\Generative_AI_from_scratch\vs_code_practice\jarvis
+cd C:\Users\...\jarvis
 ```
 
 2. Create a virtual environment:
